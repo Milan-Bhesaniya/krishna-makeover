@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Krishna Beauty Salon | Where Beauty Meets Perfection</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@400;600;700&amp;family=Manrope:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "primary-fixed-dim": "#efbe7a",
+                        "surface-container-low": "#f3f3f3",
+                        "on-tertiary-container": "#133a60",
+                        "on-secondary-fixed-variant": "#56442b",
+                        "outline-variant": "#d3c4b4",
+                        "primary-fixed": "#ffddb2",
+                        "surface-tint": "#7c571d",
+                        "on-error": "#ffffff",
+                        "secondary-container": "#f7dbb9",
+                        "surface-container-lowest": "#ffffff",
+                        "on-secondary": "#ffffff",
+                        "on-tertiary-fixed": "#001d36",
+                        "error-container": "#ffdad6",
+                        "on-background": "#1a1c1c",
+                        "surface-variant": "#e2e2e2",
+                        "on-primary-fixed": "#291800",
+                        "on-surface-variant": "#4f4539",
+                        "secondary": "#6f5b40",
+                        "on-primary-fixed-variant": "#614005",
+                        "background": "#f9f9f9",
+                        "tertiary-container": "#83a5d0",
+                        "primary": "#7c571d",
+                        "error": "#ba1a1a",
+                        "primary-container": "#c89b5a",
+                        "on-primary": "#ffffff",
+                        "on-surface": "#1a1c1c",
+                        "inverse-on-surface": "#f1f1f1",
+                        "on-tertiary-fixed-variant": "#25496f",
+                        "on-secondary-container": "#735f44",
+                        "secondary-fixed": "#fadebc",
+                        "surface-container-highest": "#e2e2e2",
+                        "tertiary-fixed-dim": "#a7c9f6",
+                        "tertiary": "#3e6088",
+                        "surface-bright": "#f9f9f9",
+                        "inverse-primary": "#efbe7a",
+                        "surface": "#f9f9f9",
+                        "tertiary-fixed": "#d2e4ff",
+                        "on-error-container": "#93000a",
+                        "on-secondary-fixed": "#271904",
+                        "on-tertiary": "#ffffff",
+                        "surface-container": "#eeeeee",
+                        "on-primary-container": "#503300",
+                        "secondary-fixed-dim": "#ddc2a2",
+                        "surface-container-high": "#e8e8e8",
+                        "outline": "#817567",
+                        "surface-dim": "#dadada",
+                        "inverse-surface": "#2f3131"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "1rem",
+                        "lg": "2rem",
+                        "xl": "3rem",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "headline": ["Noto Serif"],
+                        "body": ["Manrope"],
+                        "label": ["Manrope"]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        body { font-family: 'Manrope', sans-serif; background-color: #f9f9f9; color: #1a1c1c; scroll-behavior: smooth; }
+        h1, h2, h3, .font-serif { font-family: 'Noto Serif', serif; }
+        .glass-nav { background: rgba(255, 255, 255, 0.8); backdrop-filter: blur(12px); }
+        .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24; }
+    </style>
+</head>
+<body class="bg-surface text-on-surface">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-white/80 dark:bg-stone-900/80 backdrop-blur-md shadow-sm">
+<nav class="flex justify-between items-center max-w-5xl mx-auto px-6 h-20">
+<div class="font-serif text-2xl tracking-tight text-stone-900 dark:text-stone-50">Krishna Beauty Salon</div>
+<div class="hidden md:flex items-center gap-8">
+<a class="text-stone-600 dark:text-stone-400 hover:text-amber-600 transition-colors text-sm font-medium" href="#services">Services</a>
+<a class="text-stone-600 dark:text-stone-400 hover:text-amber-600 transition-colors text-sm font-medium" href="#gallery">Gallery</a>
+<a class="text-stone-600 dark:text-stone-400 hover:text-amber-600 transition-colors text-sm font-medium" href="#pricing">Pricing</a>
+<a class="text-stone-600 dark:text-stone-400 hover:text-amber-600 transition-colors text-sm font-medium" href="#about">About</a>
+<a class="text-stone-600 dark:text-stone-400 hover:text-amber-600 transition-colors text-sm font-medium" href="#contact">Contact</a>
+</div>
+<button class="bg-primary-container text-on-primary px-5 py-2.5 rounded-full text-sm font-medium min-w-[140px] hover:opacity-80 transition-all duration-300">
+                Book Now
+            </button>
+</nav>
+</header>
+<main class="pt-20">
+<!-- Hero Section -->
+<section class="py-24 md:py-32 flex flex-col items-center text-center max-w-3xl mx-auto px-6 space-y-6">
+<div class="w-16 h-16 bg-primary-container/10 rounded-full flex items-center justify-center mb-4">
+<span class="material-symbols-outlined text-primary text-3xl" data-icon="spa">spa</span>
+</div>
+<h1 class="text-4xl md:text-6xl font-semibold text-on-surface leading-tight">Krishna Beauty Salon</h1>
+<p class="text-xl md:text-2xl text-primary font-serif italic italic text-gray-500">'Where Beauty Meets Perfection'</p>
+<p class="text-sm md:text-base text-gray-600 max-w-xl mx-auto leading-relaxed">
+                Experience a sanctuary of elegance and renewal. We combine traditional artistry with modern techniques to unveil your most radiant self in a serene boutique environment.
+            </p>
+<div class="flex flex-col md:flex-row gap-4 pt-4">
+<a class="bg-[#C89B5A] text-white px-8 py-4 rounded-full text-sm font-medium min-w-[160px] flex items-center justify-center gap-2 hover:bg-primary transition-all shadow-lg shadow-primary-container/20" href="#">
+<span class="material-symbols-outlined text-lg" data-icon="chat">chat</span> WhatsApp
+                </a>
+<a class="border-2 border-[#C89B5A] text-[#C89B5A] px-8 py-4 rounded-full text-sm font-medium min-w-[160px] flex items-center justify-center gap-2 hover:bg-primary-container/5 transition-all" href="tel:+">
+<span class="material-symbols-outlined text-lg" data-icon="call">call</span> Call Now
+                </a>
+</div>
+</section>
+<!-- Services Section (Bento Inspired Grid) -->
+<section class="py-16 max-w-5xl mx-auto px-6" id="services">
+<div class="text-center mb-12">
+<h2 class="text-3xl md:text-4xl font-semibold text-on-surface mb-2">Our Signature Services</h2>
+<p class="text-lg text-gray-500">Meticulously curated treatments for your complete transformation.</p>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-3 gap-6">
+<!-- Facial -->
+<div class="relative group aspect-[4/5] rounded-xl overflow-hidden shadow-sm">
+<img alt="Facial Treatment" class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Close-up of a serene woman receiving a luxurious facial treatment with creamy mask in a softly lit spa setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCsYC1E6bsb50MbX59DUlqhxWjwPf9s8Afd5ny124Q2vbMjvUYb4o3RKtODKymgRNSwi2dvFTGSUCGHb5nzWQb00kbtP3xbOEH70A-BrSWQ-ALSn9lIRFYEWWiL_OE8i5J_PCWzoiltsko3AgNjBajk1Uykv11YGuiHex186BK2_wAUv-1m5wYk_JoEyYHnVrDfDZDR2uKkzmvMiKAcxf81gXyMz39ounOXPuwx8T0aK4Ck650fB-AOC1HLZZYUKgyCr3NW-5Xjfg"/>
+<div class="absolute inset-0 bg-gradient-to-t from-stone-900/80 via-transparent to-transparent"></div>
+<div class="absolute bottom-6 left-6">
+<h3 class="text-white text-xl font-medium tracking-wide">Facial</h3>
+<p class="text-white/70 text-xs mt-1">Glow Renewal</p>
+</div>
+</div>
+<!-- Hair -->
+<div class="relative group aspect-[4/5] rounded-xl overflow-hidden shadow-sm">
+<img alt="Hair Styling" class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Stylist working on long flowing chestnut hair with professional tools in a bright modern salon environment" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBPFQyJdBZtqiE58uzMq1gt2xWL_bmzG3ajkD8NUkw2mkJtF5lhrbcvBaHuRh8WSq-2ugPLjCi7PZj7Hhct10zTfaZnRHDBq0UqnTWKhsyhpIlKF7bh4mRjbl6MzkdY6V89-kPMk3AaLmQ7E_M976g3tqGTP9Jsl2D4x2TGjuAXD-jlGOmzJ5wAbpGAt0zCViPp9NbYHle4AIi4j2qGAAwHZn8oQiRiPNY0blvTTcs4zmDJY76t_vPgDIBmAfFRdt-eevUZsKmFAQ"/>
+<div class="absolute inset-0 bg-gradient-to-t from-stone-900/80 via-transparent to-transparent"></div>
+<div class="absolute bottom-6 left-6">
+<h3 class="text-white text-xl font-medium tracking-wide">Hair</h3>
+<p class="text-white/70 text-xs mt-1">Style &amp; Care</p>
+</div>
+</div>
+<!-- Wax -->
+<div class="relative group aspect-[4/5] rounded-xl overflow-hidden shadow-sm">
+<img alt="Waxing Services" class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Professional waxing set with golden warm wax and spatulas on a clean white tray with organic elements" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA48OhDxOraHkBAEhaiFKnv4iCZ0t2n8JWgxq0tAl8xvIir8FzhST_IniU7nao5-Rfnv5PheFDiabZzdCeWP_9KS3xlxIVswEr9dBL5U146RsLdSvC5XtX8LruWBYlJ_5hdykHCXa40GY8FLGZ_NQWM-0XTzXmz7L1UUGaG_8dmAueQa-6KmIxfS18nqySd5gSoqEsdsxhOVDG2CZRIlmz2c4OKIvQFAjRcIS3stSdoTIuJoahMt8b77vzL5PSkzttacujDl_-sMQ"/>
+<div class="absolute inset-0 bg-gradient-to-t from-stone-900/80 via-transparent to-transparent"></div>
+<div class="absolute bottom-6 left-6">
+<h3 class="text-white text-xl font-medium tracking-wide">Wax</h3>
+<p class="text-white/70 text-xs mt-1">Smooth Silk</p>
+</div>
+</div>
+<!-- Eyebrow -->
+<div class="relative group aspect-[4/5] rounded-xl overflow-hidden shadow-sm">
+<img alt="Eyebrow Shaping" class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Extreme close-up of perfectly shaped and groomed eyebrows on a face with natural soft makeup" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBfSl3I8YcsKf7xlz7yYbe6zFMMzcsgvvUWyp2cjHH-dRi3ae5L9QbF0iQhqyO5yPBCFv8OMJdJdKkKKuMdMxPrKUa9Z-c2yGrFo2AzXOFc4qTPTFNph-hN43ktpPwa5lhdhYQNej7vdkgcw2i7lqCJ2iplCyfpSIYaMCiT9-zo6Ns7ypC13l1rOR4eZQEe-PLNqQ399rSrJneYOfS0Q201YcVfObda-zsyiJEyhm9gkLIKDYtTPigLjx6V6ylS9QdhD2J-M2p10g"/>
+<div class="absolute inset-0 bg-gradient-to-t from-stone-900/80 via-transparent to-transparent"></div>
+<div class="absolute bottom-6 left-6">
+<h3 class="text-white text-xl font-medium tracking-wide">Eyebrow</h3>
+<p class="text-white/70 text-xs mt-1">Perfect Arch</p>
+</div>
+</div>
+<!-- D-Tan -->
+<div class="relative group aspect-[4/5] md:col-span-2 rounded-xl overflow-hidden shadow-sm">
+<img alt="Skin D-Tan" class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Aesthetic shot of luxury skin care products on a stone surface with soft morning light and palm leaf shadows" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDIhAccwDnskcZmJjpFoS9TV6lsq-hLgwmUVLLFX9U3fQeJXARTFwX6SP-F0k-utvXsVdGUMo2Rr8BUsYI-Yq8uHW2PV_8b3FLMPlacedb2w2UGNRoGOJscziNOf_abluNqXrTT6HHvrR1xTaY7N2TL-2PPdSJuPQ8F6yts7isJpvp9KNZ2CvXEtoU6_IWT49AwLbJMugUb7F35yU6l9ZjxwgG5ch-uj3UCMtYSkD26ZtRYl1cSstAME77JSLbC7JpEhXYSThhWLg"/>
+<div class="absolute inset-0 bg-gradient-to-t from-stone-900/80 via-transparent to-transparent"></div>
+<div class="absolute bottom-6 left-6">
+<h3 class="text-white text-2xl font-medium tracking-wide">D-Tan</h3>
+<p class="text-white/70 text-sm mt-1">Brighten &amp; Restore</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Gallery Section -->
+<section class="py-16 bg-surface-container-low" id="gallery">
+<div class="max-w-5xl mx-auto px-6">
+<div class="text-center mb-12">
+<h2 class="text-3xl md:text-4xl font-semibold text-on-surface mb-2">The Gallery</h2>
+<p class="text-lg text-gray-500 italic">Witness the Art of Beauty</p>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-3 gap-4">
+<div class="overflow-hidden rounded-lg">
+<img alt="Salon Interior" class="w-full h-64 object-cover hover:scale-105 transition-transform duration-500" data-alt="Chic and minimalist beauty salon interior with plush beige chairs and golden accents under soft lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCGVO2A4Pd0DaJM5jJboCt1LfylQgXfk_zjprC2trR5Ko9tzfmtdondF_tTe15FdaaA6f6ef7w5oiyiQv4bRw5eIpBXXq8OdZ1iU9TmANuKeskRy5rGOXat4NNWsr-_jewMHecAs4zjxLOcrxyvZj9zimUXDgx_n3CFK-jAxt4HApXrWRZZYgLtZQCHmQv_yG2UheF_3ytGoQ9A-bA4xfDd4E7-XYbUw-8YAlpk-VW5FAqdS8hcCgyD8iL8skFqjsK70tfOiKHQUA"/>
+</div>
+<div class="overflow-hidden rounded-lg">
+<img alt="Client Glow" class="w-full h-64 object-cover hover:scale-105 transition-transform duration-500" data-alt="Beautiful woman with glowing skin and elegant makeup posing in a high-fashion editorial style" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB5RL-BhOn53X3F2PteeoqgWQcCHailwX_W-13wlRau1uMOegAah1nYXL_x2hmVshVhFuU2mxkcphvyqUHJGQQbNFtY1pDWHhEW8fnmkdWf3uyI6YMjrc9bZu8NwKtoSyhUfo7Wv4Go2jiPBguors94XzJu5HMn_0xpmk_tu9Z9DAex0i7AxHQfqY3DHcYG6dzg1RgM4lJ7Onk9qa7EL7lvdC3udgH5GCZQ0SLpwbruq_PA248YQyLBTRg1eJJxMu5H-JVCag0n7A"/>
+</div>
+<div class="overflow-hidden rounded-lg">
+<img alt="Product Display" class="w-full h-64 object-cover hover:scale-105 transition-transform duration-500" data-alt="Close-up of premium cosmetic brushes and luxury makeup palettes arranged on a marble surface" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAOpTCkSyc9X2zY0OwY6faeAArvHFc9PPJ5Dek53kuK6mxij2844qqYXAfvaw3gMEIN4wl4FaIulvXZsfs-UnMXu81MfcQTPeZZSB3KW4wpi_8YOq-U-ggJU-ixfs2aFZ08SxZqDXpWZG2MsU6YyrtZdrgmJkqUDggvT28Tlft7BEIpJzi0OMf-1ffG0AFBnp66VeCIpTSlwXEjC7Mkq2jQ1XIbYPKvmnPylYhFoPECDlx-BWnQzJn_65U5JQhbi3hdztlQysLmTA"/>
+</div>
+<div class="overflow-hidden rounded-lg">
+<img alt="Makeup Detail" class="w-full h-64 object-cover hover:scale-105 transition-transform duration-500" data-alt="Macro detail of professional eyeshadow application with vibrant but tasteful warm tones" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBhuphSXThrZuB0j3_7bXwrjDi7-L6nGD6vZWGp3TPzPJMmxVmaAWKNuJip3UCHMYKKn808az6zzd5R0tTHzaCcMgUReVPMsH26CYflR1PYx2iDnUJ1pt8lk205Bx3ANkZCIuoe4D40NbetXdSNH6dWWE44pfeUBepD8jC8wByK1BRmHpa-pDNgOpFT9V63-l1IB4UaJfU8K8CVxzTJCX-vxw3ENlfKDohXHH45xPIziY319l-PqVS43UHc8ZN0ekrVnYZdPrsi_w"/>
+</div>
+<div class="overflow-hidden rounded-lg">
+<img alt="Hair Style" class="w-full h-64 object-cover hover:scale-105 transition-transform duration-500" data-alt="Intricate braided hairstyle decorated with small flowers, viewed from behind in a sun-drenched room" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDIDeLA3WtRmA_TdsQzOr8Dw7Z-LT3j6hrdE9AcsfEhGnD22p49UhtDCUXlovl-W3crAn2pv7wuPCzoFkSrauzcSymID1XuWD4K8Nm67dr8ZH0-D0MltybhReX1r0oruCGP3rm7zTqIwmdyGcPiykwaVhf9Z0s7jbzdf18lN6sOuxYnh70ouZHnvk3dou1ejbqLaXJKnS19-8EPO3YUbm9oXGMJnH7ElpybT6tjq-XDBIdTt3ClZPX-Cpaqz-r6ev2LlrJ022PcoQ"/>
+</div>
+<div class="overflow-hidden rounded-lg">
+<img alt="Spa Element" class="w-full h-64 object-cover hover:scale-105 transition-transform duration-500" data-alt="Aromatic candles and smooth black river stones placed next to a rolled white towel for a spa experience" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCu1j3KZ6xUmhKiJHk6llZikOP86DKLm3suf7fyApGUfL5Epvynm-EaYxbwgwuzlaZRVZNLX6NSkTnlxniGx5JFLiLTdYEFOKVqJHjLYStCkS7zVWw833dfKmN4U1dHxLz472vy4C1LzedRkQE5jO2j_Bn2SmHwfM_rdqiv9W_ZjYSOGcj5guThmfP_HNxqUSptJUOkeMnkwVZbq1eig23BaoJV3hlPUlXT_soWTrlUe0AMf_L7cKShhZan2QIEnX6JqhtB-crw2w"/>
+</div>
+</div>
+</div>
+</section>
+<!-- Pricing Section -->
+<section class="py-16 max-w-5xl mx-auto px-6" id="pricing">
+<div class="text-center mb-12">
+<h2 class="text-3xl md:text-4xl font-semibold text-on-surface mb-2">Our Menu</h2>
+<p class="text-lg text-gray-500">Transparent pricing for premium indulgence.</p>
+</div>
+<div class="grid md:grid-cols-2 gap-8 items-start">
+<!-- Facial & Skin -->
+<div class="p-8 rounded-xl bg-white shadow-sm hover:shadow-md transition-shadow border border-outline-variant/10">
+<div class="flex items-center gap-3 mb-6">
+<span class="material-symbols-outlined text-primary" data-icon="face">face</span>
+<h3 class="text-xl font-semibold font-serif">Facial &amp; Skin Care</h3>
+</div>
+<div class="space-y-4">
+<div class="flex justify-between items-center py-2 border-b border-surface-container">
+<span class="text-sm text-gray-700">Deep Cleansing Facial</span>
+<span class="text-sm font-bold text-primary">₹1,200</span>
+</div>
+<div class="flex justify-between items-center py-2 border-b border-surface-container">
+<span class="text-sm text-gray-700">Golden Glow Facial</span>
+<span class="text-sm font-bold text-primary">₹2,500</span>
+</div>
+<div class="flex justify-between items-center py-2 border-b border-surface-container">
+<span class="text-sm text-gray-700">Fruit Detox Therapy</span>
+<span class="text-sm font-bold text-primary">₹1,500</span>
+</div>
+<div class="flex justify-between items-center py-2">
+<span class="text-sm text-gray-700">Full Face D-Tan</span>
+<span class="text-sm font-bold text-primary">₹800</span>
+</div>
+</div>
+</div>
+<!-- Hair & Grooming -->
+<div class="p-8 rounded-xl bg-white shadow-sm hover:shadow-md transition-shadow border border-outline-variant/10">
+<div class="flex items-center gap-3 mb-6">
+<span class="material-symbols-outlined text-primary" data-icon="content_cut">content_cut</span>
+<h3 class="text-xl font-semibold font-serif">Hair &amp; Styling</h3>
+</div>
+<div class="space-y-4">
+<div class="flex justify-between items-center py-2 border-b border-surface-container">
+<span class="text-sm text-gray-700">Signature Haircut</span>
+<span class="text-sm font-bold text-primary">₹600</span>
+</div>
+<div class="flex justify-between items-center py-2 border-b border-surface-container">
+<span class="text-sm text-gray-700">Hydrating Hair Spa</span>
+<span class="text-sm font-bold text-primary">₹1,800</span>
+</div>
+<div class="flex justify-between items-center py-2 border-b border-surface-container">
+<span class="text-sm text-gray-700">Hair Coloring (Root Touchup)</span>
+<span class="text-sm font-bold text-primary">₹1,200</span>
+</div>
+<div class="flex justify-between items-center py-2">
+<span class="text-sm text-gray-700">Bridal Hair Styling</span>
+<span class="text-sm font-bold text-primary">₹3,500+</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- About Section -->
+<section class="py-16 max-w-3xl mx-auto px-6 text-center space-y-6" id="about">
+<h2 class="text-3xl md:text-4xl font-semibold text-on-surface">Our Philosophy</h2>
+<p class="text-lg text-gray-500 italic">"Excellence in every stroke, care in every touch."</p>
+<div class="text-sm text-gray-600 leading-relaxed space-y-4">
+<p>At Krishna Beauty Salon, we believe that beauty is an art form. Founded on the principles of uncompromising hygiene, premium professionalism, and the highest quality products, we strive to create a sanctuary where every client feels like royalty.</p>
+<p>Our team of expert stylists and aestheticians are dedicated to providing personalized treatments that cater to your unique needs, ensuring that you leave our doors feeling refreshed, confident, and perfectly radiant.</p>
+</div>
+<div class="grid grid-cols-3 gap-8 pt-8">
+<div class="flex flex-col items-center">
+<span class="material-symbols-outlined text-primary text-3xl mb-2" data-icon="sanitizer">sanitizer</span>
+<span class="text-xs font-semibold tracking-wider uppercase text-on-surface">Hygiene First</span>
+</div>
+<div class="flex flex-col items-center">
+<span class="material-symbols-outlined text-primary text-3xl mb-2" data-icon="workspace_premium">workspace_premium</span>
+<span class="text-xs font-semibold tracking-wider uppercase text-on-surface">Premium Products</span>
+</div>
+<div class="flex flex-col items-center">
+<span class="material-symbols-outlined text-primary text-3xl mb-2" data-icon="badge">badge</span>
+<span class="text-xs font-semibold tracking-wider uppercase text-on-surface">Expert Team</span>
+</div>
+</div>
+</section>
+<!-- Contact Section -->
+<section class="py-16 max-w-xl mx-auto px-6 text-center space-y-8" id="contact">
+<h2 class="text-3xl md:text-4xl font-semibold text-on-surface">Visit Us</h2>
+<div class="space-y-2">
+<p class="text-lg text-on-surface font-medium">+91 98765 43210</p>
+<p class="text-gray-500">krishna.salon@example.com</p>
+<p class="text-gray-600 mt-4 leading-relaxed">
+                    123 Beauty Lane, Elegance District,<br/>
+                    Mumbai, Maharashtra 400001
+                </p>
+</div>
+<div class="flex justify-center gap-6">
+<a class="text-primary hover:scale-110 transition-transform" href="#">
+<span class="material-symbols-outlined text-3xl" data-icon="photo_camera">photo_camera</span>
+<p class="text-[10px] mt-1 font-bold uppercase tracking-tighter">Instagram</p>
+</a>
+</div>
+<div class="flex flex-col md:flex-row gap-4 pt-4 justify-center">
+<a class="bg-[#C89B5A] text-white px-5 py-2.5 rounded-full text-sm font-medium min-w-[140px] flex items-center justify-center gap-2 hover:opacity-90" href="#">
+<span class="material-symbols-outlined text-lg" data-icon="chat">chat</span> WhatsApp
+                </a>
+<a class="border-2 border-[#C89B5A] text-[#C89B5A] px-5 py-2.5 rounded-full text-sm font-medium min-w-[140px] flex items-center justify-center gap-2 hover:bg-primary-container/5" href="tel:+">
+<span class="material-symbols-outlined text-lg" data-icon="call">call</span> Call Now
+                </a>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-stone-50 dark:bg-stone-950 w-full py-12 mt-16">
+<div class="flex flex-col md:flex-row justify-between items-center max-w-5xl mx-auto px-6 gap-6">
+<div class="font-serif text-xl text-stone-800 dark:text-stone-200">Krishna Beauty Salon</div>
+<p class="text-stone-500 dark:text-stone-500 font-sans text-sm tracking-wide">© 2024 Krishna Beauty Salon. All rights reserved.</p>
+<div class="flex gap-6">
+<a class="text-stone-500 hover:text-amber-600 transition-all underline-offset-4 hover:underline text-sm" href="#">Privacy Policy</a>
+<a class="text-stone-500 hover:text-amber-600 transition-all underline-offset-4 hover:underline text-sm" href="#">Terms of Service</a>
+<a class="text-stone-500 hover:text-amber-600 transition-all underline-offset-4 hover:underline text-sm" href="#">Instagram</a>
+</div>
+</div>
+</footer>
+</body></html>
